@@ -1,0 +1,1 @@
+To allow users to set up an account for students (themselves and/or their children), register for dance classes, and pay dues as needed.
